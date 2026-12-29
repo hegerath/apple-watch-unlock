@@ -20,7 +20,7 @@ Wake events restart only this daemon's BlueZ discovery session and clear cached 
 
 - Linux with BlueZ, systemd-logind, and a Bluetooth LE adapter.
 - GNOME 51 on Wayland and the enabled Apple Watch Unlock GNOME extension for Watch unlocking. Without it, or on other desktops, Watch unlocking is paused; password unlocking and auto-lock remain available.
-- Rust/Cargo and a C linker for building. No Python dependency for the daemon.
+- Rust/Cargo and a C linker for building.
 - Apple Watch and its IRK (see below).
 
 Build/runtime packages, for example:
@@ -84,7 +84,7 @@ The small [build-rpm.sh](build-rpm.sh) reads the package version from the spec, 
 The locally built RPM is unsigned. Install the main binary RPM with
 
 ```bash
-sudo -A dnf --nogpgcheck install ./rpmbuild/RPMS/x86_64/apple-watch-unlock-0.3.0-1.fc45.x86_64.rpm
+sudo -A dnf --nogpgcheck install ./rpmbuild/RPMS/x86_64/apple-watch-unlock-0.3.1-1.fc45.x86_64.rpm
 ```
 
 (adjust the release/architecture for your build). Configure your IRK and enable the user service below. Installation does not start it automatically.

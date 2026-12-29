@@ -1,11 +1,11 @@
 Name:           apple-watch-unlock
-Version:        0.3.0
+Version:        0.3.1
 Release:        1%{?dist}
 Summary:        Unlock your own GNOME session with a nearby Apple Watch
 
 # All dual-licensed Rust dependencies are used under MIT.
-License:        MIT AND Unicode-3.0
-URL:            https://github.com/DavidSt49/watch-unlock-linux
+License:        MIT
+URL:            https://github.com/hegerath/apple-watch-unlock
 Source0:        %{name}-%{version}.tar.gz
 Source1:        %{name}-%{version}-vendor.tar.gz
 
@@ -80,6 +80,9 @@ GIO_USE_VFS=local dbus-run-session -- gjs -m tests/authorization-dbus.js
 %{_datadir}/gnome-shell/extensions/apple-watch-unlock@watch-unlock-linux/
 
 %changelog
+* Tue Dec 29 2026 apple-watch-unlock contributors - 0.3.1-1
+- Release version 0.3.1.
+
 * Tue Dec 29 2026 apple-watch-unlock contributors - 0.3.0-1
 - Release version 0.3.0.
 
@@ -96,5 +99,4 @@ GIO_USE_VFS=local dbus-run-session -- gjs -m tests/authorization-dbus.js
 - Ship an example user configuration in the documentation directory.
 
 * Tue Dec 29 2026 apple-watch-unlock contributors - 0.1.0-1
-- Replace the Python daemon with an unprivileged Rust user service.
 - Refresh BLE discovery on GNOME screen activation and system resume.
