@@ -1,0 +1,16 @@
+[Unit]
+Description=Apple Watch Unlock (Rust, current user)
+After=graphical-session-pre.target
+PartOf=graphical-session.target
+
+[Service]
+Type=simple
+# Adjust hci0/hci1 to match your Bluetooth adapter
+Environment=APPLE_WATCH_UNLOCK_ADAPTER=hci0
+ExecStart=/usr/libexec/apple-watch-unlock
+Restart=always
+RestartSec=5
+UMask=0077
+
+[Install]
+WantedBy=graphical-session.target

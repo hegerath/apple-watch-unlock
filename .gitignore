@@ -1,0 +1,24 @@
+# Build artifacts
+/target/
+/rpmbuild/
+*.rpm
+*.shell-extension.zip
+
+# Logs
+*.log
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+*.orig
+*.rej
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Captures (for development)
+captures/

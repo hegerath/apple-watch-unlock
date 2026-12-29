@@ -1,0 +1,7 @@
+{
+  "uuid": "apple-watch-unlock@watch-unlock-linux",
+  "name": "Apple Watch Unlock",
+  "description": "Reports when the GNOME unlock prompt is visible",
+  "shell-version": ["51"],
+  "session-modes": ["user", "unlock-dialog"]
+}
